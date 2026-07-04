@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "246605259644",
+    "project_id": "dianauas-6e4d6",
+    "storage_bucket": "dianauas-6e4d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:246605259644:android:62866e3bc90a16c7757af9",
+        "android_client_info": {
+          "package_name": "com.example.dianauas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKr8D0D8K9r8ObUPrvTE5aDlrPXDENqLg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
